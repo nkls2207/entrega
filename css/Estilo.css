@@ -1,0 +1,38 @@
+.btn-interactive {
+  transition: transform 0.4s ease-in-out;
+
+}
+
+.btn-interactive:hover,
+.btn-interactive:focus {
+  transform: scale(1.1); /* agranda al hover o focus */
+}
+
+.btn-interactive:active {
+  transform: scale(0.95); /* reduce al hacer click */
+}
+
+
+.text-responsive {
+  font-size: 14px;
+}
+
+@media (min-width: 640px) {
+  .text-responsive { font-size: 16px; }
+}
+
+@media (min-width: 768px) {
+  .text-responsive { font-size: 18px; }
+}
+
+@media (min-width: 1280px) {
+  .text-responsive { font-size: 22px; }
+}
+
+
+
+
+
+
+
+
